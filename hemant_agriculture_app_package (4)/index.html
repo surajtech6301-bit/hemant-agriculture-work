@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hemant Sonkar Agriculture Work</title>
+<style>
+:root{--forest:#123c2b;--leaf:#2f7447;--mint:#e8f2e8;--cream:#f5f4eb;--gold:#d5a84b;--ink:#18352a;--muted:#6e8175;--line:#dce6dc}
+*{box-sizing:border-box}
+body{margin:0;background:linear-gradient(180deg,#e7efe5 0%,#f5f4eb 44%,#eef3ed 100%);font-family:Arial,sans-serif;color:var(--ink)}
+header{position:relative;overflow:hidden;background:radial-gradient(circle at 85% 10%,#3f8050 0,transparent 34%),linear-gradient(135deg,#0e3024,#1d5738 65%,#285f3b);color:white;padding:28px 18px 25px;border-radius:0 0 28px 28px;box-shadow:0 9px 24px #143d2b30}
+header:after{content:"🌾";position:absolute;right:18px;bottom:-13px;font-size:88px;opacity:.15;transform:rotate(-15deg)}
+header h2{margin:0;font-size:23px;letter-spacing:1.5px;font-weight:800}
+header h3{font-size:13px;letter-spacing:3px;color:#e3c77f;margin:8px 0 0!important}
+header p{font-size:11px;letter-spacing:2.4px;color:#d8e9d9;margin:9px 0 0}
+.container{padding:17px 14px 30px;max-width:640px;margin:auto}
+.card{background:rgba(255,255,255,.94);padding:18px;border:1px solid #ffffff;border-radius:19px;margin-bottom:15px;box-shadow:0 7px 22px #183d2b0d,0 1px 3px #183d2b0a}
+h3{margin:0 0 14px;font-size:17px;color:var(--forest)}
+label{display:block;margin:13px 0 6px;font-weight:700;font-size:13px;color:#405b49}
+input,select,textarea{width:100%;padding:13px 14px;border:1px solid var(--line);border-radius:11px;font-size:16px;background:#fbfdfb;color:var(--ink);outline:none;transition:.2s}
+input:focus,select:focus,textarea:focus{border-color:var(--leaf);box-shadow:0 0 0 3px #2f74471a}
+button{border:0;padding:12px 14px;border-radius:11px;background:linear-gradient(135deg,#2f7447,#1e5937);color:white;font-size:14px;font-weight:700;cursor:pointer;box-shadow:0 3px 8px #1c59351c}
+button:active{transform:scale(.98);opacity:.9}
+.full{width:100%;margin-top:13px;padding:14px}
+.stats{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.stat{background:linear-gradient(145deg,#f0f6ef,#e4efe3);padding:15px;border:1px solid #e0ebdf;border-radius:14px;color:#597161;font-size:12px}
+.stat b{font-size:23px;display:block;margin-top:7px;color:var(--forest);letter-spacing:-.4px}
+.entry{border-bottom:1px solid #e8eee7;padding:14px 2px;color:#4e6656;line-height:1.65;font-size:13px}
+.entry:last-child{border:0}
+.entry>b{font-size:15px;color:var(--forest)}
+.actions{display:flex;gap:8px;margin-top:10px}
+.actions button{flex:1}
+.danger{background:linear-gradient(135deg,#bd4b43,#9d302d)}
+.hidden{display:none}
+#breakLog{background:#f1f6ef!important;border:1px solid #e0eadf}
+#breakLogItems{color:#45664d!important}
+textarea{min-height:75px;resize:vertical}
+@media(min-width:520px){.container{padding-top:22px}.stats{gap:13px}}
+@media print{body{background:white}header{background:#174c2c!important;-webkit-print-color-adjust:exact;print-color-adjust:exact}.card:first-child,.card:nth-child(2),.entry button,.card:last-child>button{display:none}.card{box-shadow:none;border:1px solid #ddd}}
+</style>
+
+<link rel="manifest" href="manifest.webmanifest">
+<meta name="theme-color" content="#123c2b">
+<link rel="icon" href="tractor-icon.svg" type="image/svg+xml">
+</head>
+<body>
+<header>
+<div style="display:flex;align-items:center;justify-content:center;gap:10px;margin-bottom:10px">
+<svg viewBox="0 0 120 76" width="76" height="50" role="img" aria-label="Tractor logo">
+<path d="M7 52h17l7-19h28l9 19h8" fill="none" stroke="#e2bd55" stroke-width="5" stroke-linejoin="round"/>
+<path d="M34 32h28l7 20H25z" fill="#2f8b4c" stroke="#f4d47a" stroke-width="2"/>
+<path d="M42 32V15h21l9 17" fill="#1e6038" stroke="#f4d47a" stroke-width="2"/>
+<path d="M47 18h12v11H47z" fill="#cce5d2"/>
+<path d="M73 40h18l8 12H70z" fill="#d5a84b"/>
+<circle cx="35" cy="57" r="14" fill="#172c20" stroke="#e2bd55" stroke-width="4"/>
+<circle cx="35" cy="57" r="5" fill="#d8e6d7"/>
+<circle cx="87" cy="58" r="9" fill="#172c20" stroke="#e2bd55" stroke-width="3"/>
+<circle cx="87" cy="58" r="3" fill="#d8e6d7"/>
+<path d="M12 50h13M99 51h10" stroke="#f4d47a" stroke-width="3" stroke-linecap="round"/>
+</svg>
+<div style="text-align:left"><div style="font-size:10px;letter-spacing:2px;color:#d5c17d">FARM • FIELD • WORK</div><div style="font-size:19px;font-weight:900;letter-spacing:1px">HEMANT SONKAR</div></div>
+</div>
+<h3>AGRICULTURE WORK</h3>
+<p>📍 KHAIRWAR KALA</p>
+<div id="cloudStatus" style="display:inline-block;margin-top:12px;padding:6px 11px;border:1px solid #71977b;border-radius:20px;font-size:11px;color:#e8f4e8">📱 इस डिवाइस में डेटा सेव</div>
+</header>
+
+<div class="container" id="appContainer">
+
+<div class="card">
+<h3>📊 आज का हिसाब</h3>
+<div class="stats">
+<div class="stat">कुल काम<b id="jobs">0</b></div>
+<div class="stat">कुल कमाई<b id="income">₹0</b></div>
+<div class="stat">कुल घंटे<b id="hours">0</b></div>
+<div class="stat">अतिरिक्त मिनट<b id="minutes">0</b></div>
+</div>
+</div>
+<div class="card">
+<h3>➕ नया काम जोड़ें</h3>
+<label>तारीख</label><input type="date" id="date">
+<label>किसान / ग्राहक का नाम</label><input id="customer" placeholder="नाम लिखें">
+<label>काम की जगह</label><input id="place" placeholder="गांव / खेत">
+<label>काम का प्रकार</label>
+<select id="workType">
+<option value="Rotovater">1. Rotovater (रोटावेटर)</option>
+<option value="Rapotni">2. Rapotni (रापटनी)</option>
+<option value="Jutai">3. Jutai (जुताई)</option>
+<option value="Thresor">4. Thresor (थ्रेसर)</option>
+</select>
+<input type="hidden" id="mode" value="hour">
+<div id="hourFields">
+<label>Start Time</label>
+<div style="display:flex;gap:8px">
+<input type="time" id="start">
+<button type="button" onclick="stampTime('start')" style="white-space:nowrap">▶ काम शुरू</button>
+</div>
+<label>End Time</label>
+<div style="display:flex;gap:8px">
+<input type="time" id="end">
+<button type="button" onclick="stampTime('end')" style="white-space:nowrap;background:#b56a16">■ काम बंद</button>
+</div>
+<label>ब्रेक का समय</label>
+<div style="display:flex;gap:8px;margin-bottom:8px">
+<button type="button" onclick="breakStart()" style="flex:1;background:#b56a16">⏸ ब्रेक शुरू</button>
+<button type="button" onclick="breakEnd()" style="flex:1;background:#176b37">▶ ब्रेक खत्म</button>
+</div>
+<div id="breakLog" style="margin:10px 0;padding:10px;background:#f3f7f3;border-radius:8px">
+<b>🕒 ब्रेक का रिकॉर्ड</b>
+<div id="breakLogItems" style="margin-top:7px;font-size:14px;color:#355b40">अभी कोई ब्रेक रिकॉर्ड नहीं है।</div>
+</div>
+<label>कुल ब्रेक (मिनट)</label><input type="number" id="break" value="0" min="0">
+<label>प्रति घंटा रेट (₹)</label><input type="number" id="rateHour" placeholder="जैसे 500" min="0" step="0.01">
+</div>
+<div id="dayFields" class="hidden">
+<label>कुल दिन (आधा दिन = 0.5)</label><input type="number" id="days" step="0.5" min="0.5">
+<label>प्रति दिन रेट (₹)</label><input type="number" id="rateDay" placeholder="जैसे 3000" min="0" step="0.01">
+</div>
+<label>अतिरिक्त जानकारी</label><textarea id="notes" placeholder="काम का विवरण"></textarea>
+<button class="full" onclick="saveWork()">💾 काम सेव करें</button>
+<button class="full" style="background:#64776a" onclick="cancelEdit()">नया रिकॉर्ड / Cancel Edit</button>
+</div>
+<div class="card">
+<h3>📒 काम की हिस्ट्री</h3>
+<input id="search" placeholder="नाम से खोजें..." oninput="render()">
+<div id="history"></div>
+<button class="full" onclick="exportCSV()">📥 CSV डाउनलोड करें</button>
+<button class="full" onclick="window.print()">🖨️ रिपोर्ट प्रिंट करें</button>
+
+</div>
+</div>
+<script>
+// फिलहाल रिकॉर्ड इसी डिवाइस के ब्राउज़र में सेव होंगे।
+let records=JSON.parse(localStorage.getItem("agriRecords")||"[]");
+let editId=null;
+
+let activeBreakStartedAt=null;
+let breakSessions=[];
+function clockLabel(timestamp){
+  return new Date(timestamp).toLocaleTimeString("en-IN",{hour:"2-digit",minute:"2-digit",hour12:true});
+}
+function renderBreakLog(){
+  const target=document.getElementById("breakLogItems");
+  if(!target)return;
+  target.innerHTML=breakSessions.map((b,i)=>{
+    const duration=b.endAt ? (b.minutes+" मिनट") : "अभी ब्रेक चालू है";
+    return `<div style="padding:7px 0;border-bottom:1px solid #dce7dc">
+      <b>ब्रेक ${i+1}:</b> ${escapeHTML(b.startLabel||clockLabel(b.startAt))}
+      ${b.endLabel ? " से "+escapeHTML(b.endLabel) : " से ..."}
+      <span style="float:right;font-weight:bold">${duration}</span>
+    </div>`;
+  }).join("")||"अभी कोई ब्रेक रिकॉर्ड नहीं है।";
+}
+function breakStart(){
+  if(activeBreakStartedAt!==null){alert("ब्रेक पहले से चालू है।");return;}
+  activeBreakStartedAt=Date.now();
+  breakSessions.push({startAt:activeBreakStartedAt,startLabel:clockLabel(activeBreakStartedAt),endAt:null,endLabel:"",minutes:0});
+  renderBreakLog();
+}
+function breakEnd(){
+  if(activeBreakStartedAt===null){alert("पहले 'ब्रेक शुरू' बटन दबाएँ।");return;}
+  const endedAt=Date.now();
+  const elapsed=Math.max(0,Math.round((endedAt-activeBreakStartedAt)/60000));
+  const field=document.getElementById("break");
+  field.value=(Number(field.value)||0)+elapsed;
+  const session=breakSessions[breakSessions.length-1];
+  if(session){session.endAt=endedAt;session.endLabel=clockLabel(endedAt);session.minutes=elapsed;}
+  activeBreakStartedAt=null;
+  renderBreakLog();
+}
+function stampTime(field){
+  const now=new Date();
+  const value=String(now.getHours()).padStart(2,"0")+":"+String(now.getMinutes()).padStart(2,"0");
+  if(field==="end"&&!document.getElementById("start").value){alert("पहले 'काम शुरू' बटन दबाएँ।");return;}
+  document.getElementById(field).value=value;
+  if(field==="start")document.getElementById("end").value="";
+}
+
+document.getElementById("date").value=new Date().toLocaleDateString("en-CA");
+function persist(){
+  localStorage.setItem("agriRecords",JSON.stringify(records));
+}
+function changeMode(){
+document.getElementById("mode").value="hour";
+document.getElementById("hourFields").classList.remove("hidden");
+document.getElementById("dayFields").classList.add("hidden");
+}
+function saveWork(){
+if(activeBreakStartedAt!==null){alert("पहले 'ब्रेक खत्म' बटन दबाएँ, फिर काम सेव करें।");return;}
+let mode="hour";
+let customer=document.getElementById("customer").value.trim();
+let date=document.getElementById("date").value;
+let place=document.getElementById("place").value.trim();
+let minutes=0,payment=0,rate=0,quantity=0,start="",end="",breakMins=0;
+if(!customer||!date){alert("किसान का नाम और तारीख जरूरी है");return}
+if(mode==="hour"){
+start=document.getElementById("start").value;end=document.getElementById("end").value;
+breakMins=Number(document.getElementById("break").value)||0;
+rate=Number(document.getElementById("rateHour").value);
+if(!start||!end||!Number.isFinite(rate)||rate<=0||breakMins<0){alert("समय और सही रेट भरें");return}
+let [sh,sm]=start.split(":").map(Number),[eh,em]=end.split(":").map(Number);
+let st=sh*60+sm,en=eh*60+em;if(en<=st)en+=1440;
+minutes=en-st-breakMins;
+if(minutes<=0){alert("काम का समय या ब्रेक गलत है");return}
+quantity=minutes;payment=Math.round((minutes/60*rate)*100)/100;
+}else{
+quantity=Number(document.getElementById("days").value);rate=Number(document.getElementById("rateDay").value);
+if(!Number.isFinite(quantity)||quantity<=0||!Number.isFinite(rate)||rate<=0){alert("दिन और सही रेट भरें");return}
+payment=Math.round(quantity*rate*100)/100;
+}
+let item={id:editId||Date.now(),date,customer,place,workType:document.getElementById("workType").value,mode,minutes:mode==="hour"?minutes:0,quantity,rate,payment,notes:document.getElementById("notes").value,start,end,breakMins,breakSessions:mode==="hour"?breakSessions:[]};
+if(editId)records=records.map(r=>r.id===editId?item:r);else records.push(item);
+persist();cancelEdit();render();alert("काम का हिसाब सेव हो गया!");
+}
+function cancelEdit(){
+editId=null;
+activeBreakStartedAt=null;
+breakSessions=[];
+renderBreakLog();
+["customer","place","start","end","rateHour","rateDay","days","notes"].forEach(id=>document.getElementById(id).value="");
+document.getElementById("break").value=0;document.getElementById("mode").value="hour";changeMode();
+}
+function render(){
+let today=new Date().toLocaleDateString("en-CA"),todays=records.filter(r=>r.date===today);
+let total=todays.reduce((a,r)=>a+r.payment,0),mins=todays.reduce((a,r)=>a+r.minutes,0);
+document.getElementById("jobs").textContent=todays.length;
+document.getElementById("income").textContent="₹"+total.toFixed(2);
+document.getElementById("hours").textContent=Math.floor(mins/60);
+document.getElementById("minutes").textContent=mins%60;
+let q=document.getElementById("search").value.toLowerCase();
+let list=records.filter(r=>r.customer.toLowerCase().includes(q)||String(r.place||"").toLowerCase().includes(q)).sort((a,b)=>b.date.localeCompare(a.date));
+document.getElementById("history").innerHTML=list.map(r=>`<div class="entry"><b>${escapeHTML(r.customer)}</b><br>${r.date} | ${escapeHTML(r.place||"-")}<br>काम का प्रकार: <b>${escapeHTML(r.workType||"पुराना रिकॉर्ड")}</b><br>${r.mode==="hour"?"काम: "+Math.floor(r.minutes/60)+" घंटे "+r.minutes%60+" मिनट":"काम: "+r.quantity+" दिन"}<br>रेट: ₹${r.rate} | भुगतान: <b>₹${r.payment.toFixed(2)}</b>
+${(r.breakSessions&&r.breakSessions.length)?'<div style="margin-top:7px;padding:8px;background:#f3f7f3;border-radius:7px"><b>ब्रेक रिकॉर्ड:</b>'+r.breakSessions.map((b,i)=>'<div style="font-size:13px;margin-top:4px">ब्रेक '+(i+1)+': '+escapeHTML(b.startLabel||"")+' से '+escapeHTML(b.endLabel||"")+' ('+b.minutes+' मिनट)</div>').join("")+'</div>':''}
+<div class="actions"><button onclick="editWork(${r.id})">Edit</button><button class="danger" onclick="deleteWork(${r.id})">Delete</button></div></div>`).join("")||"अभी कोई रिकॉर्ड नहीं है";
+}
+function escapeHTML(s){return String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]))}
+function editWork(id){
+let r=records.find(x=>x.id===id);if(!r)return;editId=id;
+document.getElementById("date").value=r.date;document.getElementById("customer").value=r.customer;
+document.getElementById("place").value=r.place;document.getElementById("workType").value=r.workType||"Rotovater";document.getElementById("mode").value="hour";
+document.getElementById("notes").value=r.notes||"";changeMode();
+if(r.mode==="hour"){
+document.getElementById("rateHour").value=r.rate;document.getElementById("break").value=r.breakMins||0;
+document.getElementById("start").value=r.start||"00:00";document.getElementById("end").value=r.end||"";
+breakSessions=Array.isArray(r.breakSessions)?JSON.parse(JSON.stringify(r.breakSessions)):[];
+renderBreakLog();
+}else{document.getElementById("days").value=r.quantity;document.getElementById("rateDay").value=r.rate}
+window.scrollTo(0,0);
+}
+function deleteWork(id){
+  if(confirm("क्या यह रिकॉर्ड हटाना है?")){
+    records=records.filter(r=>r.id!==id);
+    localStorage.setItem("agriRecords",JSON.stringify(records));
+    render();
+  }
+}
+function exportCSV(){
+let rows=[["Date","Customer","Place","Work Type","Mode","Hours/Days","Rate","Payment","Notes"]];
+records.forEach(r=>rows.push([r.date,r.customer,r.place,r.workType||"",r.mode,r.mode==="hour"?r.minutes/60:r.quantity,r.rate,r.payment,r.notes||""]));
+let csv="\uFEFF"+rows.map(row=>row.map(v=>'"'+String(v??"").replace(/"/g,'""')+'"').join(",")).join("\n");
+let a=document.createElement("a"),url=URL.createObjectURL(new Blob([csv],{type:"text/csv;charset=utf-8"}));
+a.href=url;a.download="Hemant_Agriculture_Report.csv";a.click();setTimeout(()=>URL.revokeObjectURL(url),1000);
+}
+renderBreakLog();
+render();
+</script>
+
+<script>
+if ("serviceWorker" in navigator) {
+  window.addEventListener("load", () => {
+    navigator.serviceWorker.register("./sw.js").catch(err => console.log(err));
+  });
+}
+</script>
+</body>
+</html>
